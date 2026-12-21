@@ -1,0 +1,72 @@
+{
+  "version": 2,
+  "artifacts": {
+    "causal_4d_final": "outputs\\01_causal_4d_final.png",
+    "causal_4d_timeline": "outputs\\01_causal_4d_timeline.png",
+    "pareidolia_final": "outputs\\02_pareidolia_torii_final.png",
+    "pareidolia_evolution": "outputs\\02_pareidolia_evolution.png",
+    "pareidolia_svg": "outputs\\02_pareidolia_torii.svg",
+    "string_art": "outputs\\03_string_art_owl.png",
+    "radon_panel": "outputs\\03_radon_tomography_panel.png",
+    "morphogenesis": "outputs\\04a_morphogenesis_coral.png",
+    "falling_sand": "outputs\\04b_falling_sand_desert.png",
+    "fourier_final": "outputs\\04c_fourier_eclipse.png",
+    "fourier_progression": "outputs\\04c_fourier_progression.png",
+    "logit_quadtree_painting": "outputs\\05_logit_quadtree_painting.png",
+    "logit_quadtree_board": "outputs\\05_logit_quadtree_analysis.png",
+    "video_causal_4d": "outputs\\01_causal_4d_timelapse.mp4",
+    "video_pareidolia": "outputs\\02_pareidolia_bezier_film.mp4",
+    "animated_svg_pareidolia": "outputs\\02_pareidolia_torii_animated.svg",
+    "video_string_art": "outputs\\03_string_art_loom.mp4",
+    "video_morphogenesis": "outputs\\04a_morphogenesis_growth.mp4",
+    "video_falling_sand": "outputs\\04b_falling_sand_symphony.mp4",
+    "video_fourier": "outputs\\04c_fourier_eclipse_pulse.mp4",
+    "cat_keyposes": "outputs\\06_cat_keyposes.png",
+    "video_cat_eating": "outputs\\06_cat_eating.mp4"
+  },
+  "authors": {
+    "causal_4d": {
+      "backend": "offline-director",
+      "seed": 42
+    },
+    "pareidolia": {
+      "backend": "offline-director",
+      "seed": 42
+    },
+    "morphogenesis": {
+      "backend": "offline-director",
+      "seed": 42
+    },
+    "falling_sand": {
+      "backend": "offline-director",
+      "seed": 42
+    },
+    "fourier": {
+      "backend": "offline-director",
+      "seed": 42
+    },
+    "logit_quadtree": {
+      "backend": "Semantic Logit-Field Oracle",
+      "seed": 42
+    }
+  },
+  "timings_sec": {
+    "causal_4d": 187.12,
+    "pareidolia": 794.91,
+    "string_art": 63.78,
+    "physical_emergence": 67.6,
+    "logit_quadtree": 19.84,
+    "video_causal_4d": 245.26,
+    "video_pareidolia": 1217.77,
+    "video_string_art": 67.11,
+    "video_morphogenesis": 9.29,
+    "video_falling_sand": 11.33,
+    "video_fourier": 430.22,
+    "video_cat_eating": 402.94
+  },
+  "params": {
+    "scene": "",
+    "backend": "offline",
+    "seed": 42
+  }
+}

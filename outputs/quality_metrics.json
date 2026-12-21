@@ -1,0 +1,132 @@
+{
+  "01_causal_4d_final.png": {
+    "width": 960.0,
+    "height": 560.0,
+    "sharpness": 3676.055,
+    "rms_contrast": 73.131,
+    "colorfulness": 42.304,
+    "entropy": 7.6575,
+    "edge_density": 0.10481,
+    "mean_luma": 104.734
+  },
+  "01_causal_4d_timeline.png": {
+    "width": 956.0,
+    "height": 596.0,
+    "sharpness": 16917.012,
+    "rms_contrast": 75.691,
+    "colorfulness": 56.261,
+    "entropy": 6.8727,
+    "edge_density": 0.17407,
+    "mean_luma": 81.438
+  },
+  "02_pareidolia_torii_final.png": {
+    "width": 1200.0,
+    "height": 800.0,
+    "sharpness": 524.99,
+    "rms_contrast": 36.972,
+    "colorfulness": 61.169,
+    "entropy": 6.9944,
+    "edge_density": 0.05849,
+    "mean_luma": 61.282
+  },
+  "02_pareidolia_evolution.png": {
+    "width": 864.0,
+    "height": 584.0,
+    "sharpness": 8856.856,
+    "rms_contrast": 41.87,
+    "colorfulness": 57.299,
+    "entropy": 6.8156,
+    "edge_density": 0.14815,
+    "mean_luma": 65.693
+  },
+  "03_string_art_owl.png": {
+    "width": 840.0,
+    "height": 840.0,
+    "sharpness": 63328.699,
+    "rms_contrast": 77.128,
+    "colorfulness": 19.597,
+    "entropy": 6.3262,
+    "edge_density": 0.60515,
+    "mean_luma": 76.953
+  },
+  "03_radon_tomography_panel.png": {
+    "width": 1120.0,
+    "height": 404.0,
+    "sharpness": 17932.031,
+    "rms_contrast": 59.264,
+    "colorfulness": 78.755,
+    "entropy": 6.2488,
+    "edge_density": 0.35448,
+    "mean_luma": 54.24
+  },
+  "04a_morphogenesis_coral.png": {
+    "width": 768.0,
+    "height": 768.0,
+    "sharpness": 5374.215,
+    "rms_contrast": 61.178,
+    "colorfulness": 74.018,
+    "entropy": 6.0991,
+    "edge_density": 0.50927,
+    "mean_luma": 70.652
+  },
+  "04b_falling_sand_desert.png": {
+    "width": 900.0,
+    "height": 600.0,
+    "sharpness": 1206.616,
+    "rms_contrast": 40.013,
+    "colorfulness": 59.591,
+    "entropy": 7.0861,
+    "edge_density": 0.07034,
+    "mean_luma": 74.502
+  },
+  "04c_fourier_eclipse.png": {
+    "width": 720.0,
+    "height": 720.0,
+    "sharpness": 12.35,
+    "rms_contrast": 34.87,
+    "colorfulness": 75.927,
+    "entropy": 7.0384,
+    "edge_density": 0.2495,
+    "mean_luma": 60.908
+  },
+  "04c_fourier_progression.png": {
+    "width": 1065.0,
+    "height": 292.0,
+    "sharpness": 3209.216,
+    "rms_contrast": 34.927,
+    "colorfulness": 69.756,
+    "entropy": 6.6324,
+    "edge_density": 0.50495,
+    "mean_luma": 55.275
+  },
+  "05_logit_quadtree_painting.png": {
+    "width": 800.0,
+    "height": 800.0,
+    "sharpness": 271.209,
+    "rms_contrast": 33.931,
+    "colorfulness": 78.89,
+    "entropy": 6.628,
+    "edge_density": 0.03459,
+    "mean_luma": 78.532
+  },
+  "05_logit_quadtree_analysis.png": {
+    "width": 1120.0,
+    "height": 408.0,
+    "sharpness": 22716.967,
+    "rms_contrast": 47.948,
+    "colorfulness": 97.663,
+    "entropy": 6.2175,
+    "edge_density": 0.24198,
+    "mean_luma": 70.124
+  },
+  "06_cat_keyposes.png": {
+    "width": 1292.0,
+    "height": 302.0,
+    "sharpness": 12068.145,
+    "rms_contrast": 55.027,
+    "colorfulness": 44.838,
+    "entropy": 6.2196,
+    "edge_density": 0.17557,
+    "mean_luma": 138.382
+  }
+}

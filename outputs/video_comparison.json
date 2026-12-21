@@ -1,0 +1,197 @@
+{
+  "baseline": {
+    "01_causal_4d_timelapse.mp4": {
+      "sharpness": 1624.386,
+      "rms_contrast": 51.957,
+      "colorfulness": 27.444,
+      "entropy": 7.066,
+      "edge_density": 0.114,
+      "frames": 120.0,
+      "width": 720.0,
+      "height": 404.0
+    },
+    "02_pareidolia_bezier_film.mp4": {
+      "sharpness": 31.387,
+      "rms_contrast": 37.936,
+      "colorfulness": 58.64,
+      "entropy": 6.883,
+      "edge_density": 0.086,
+      "frames": 127.0,
+      "width": 640.0,
+      "height": 426.0
+    },
+    "03_string_art_loom.mp4": {
+      "sharpness": 39403.62,
+      "rms_contrast": 67.207,
+      "colorfulness": 18.823,
+      "entropy": 4.972,
+      "edge_density": 0.375,
+      "frames": 149.0,
+      "width": 720.0,
+      "height": 720.0
+    },
+    "04a_morphogenesis_growth.mp4": {
+      "sharpness": 3109.599,
+      "rms_contrast": 47.536,
+      "colorfulness": 44.705,
+      "entropy": 4.513,
+      "edge_density": 0.386,
+      "frames": 128.0,
+      "width": 640.0,
+      "height": 640.0
+    },
+    "04b_falling_sand_symphony.mp4": {
+      "sharpness": 2662.427,
+      "rms_contrast": 35.242,
+      "colorfulness": 63.901,
+      "entropy": 6.857,
+      "edge_density": 0.133,
+      "frames": 134.0,
+      "width": 600.0,
+      "height": 400.0
+    },
+    "04c_fourier_eclipse_pulse.mp4": {
+      "sharpness": 42.636,
+      "rms_contrast": 38.703,
+      "colorfulness": 72.594,
+      "entropy": 7.006,
+      "edge_density": 0.28,
+      "frames": 180.0,
+      "width": 640.0,
+      "height": 640.0
+    },
+    "06_cat_eating.mp4": {
+      "sharpness": 1182.599,
+      "rms_contrast": 23.868,
+      "colorfulness": 45.35,
+      "entropy": 6.458,
+      "edge_density": 0.157,
+      "frames": 108.0,
+      "width": 480.0,
+      "height": 300.0
+    }
+  },
+  "current": {
+    "01_causal_4d_timelapse.mp4": {
+      "sharpness": 1483.301,
+      "rms_contrast": 54.655,
+      "colorfulness": 38.605,
+      "entropy": 7.118,
+      "edge_density": 0.11,
+      "frames": 120.0,
+      "width": 720.0,
+      "height": 404.0
+    },
+    "02_pareidolia_bezier_film.mp4": {
+      "sharpness": 28.344,
+      "rms_contrast": 36.358,
+      "colorfulness": 58.71,
+      "entropy": 6.872,
+      "edge_density": 0.049,
+      "frames": 127.0,
+      "width": 640.0,
+      "height": 426.0
+    },
+    "03_string_art_loom.mp4": {
+      "sharpness": 37666.506,
+      "rms_contrast": 87.048,
+      "colorfulness": 17.709,
+      "entropy": 4.643,
+      "edge_density": 0.302,
+      "frames": 149.0,
+      "width": 720.0,
+      "height": 720.0
+    },
+    "04a_morphogenesis_growth.mp4": {
+      "sharpness": 2450.056,
+      "rms_contrast": 61.772,
+      "colorfulness": 68.229,
+      "entropy": 5.374,
+      "edge_density": 0.461,
+      "frames": 128.0,
+      "width": 640.0,
+      "height": 640.0
+    },
+    "04b_falling_sand_symphony.mp4": {
+      "sharpness": 2662.427,
+      "rms_contrast": 35.242,
+      "colorfulness": 63.901,
+      "entropy": 6.857,
+      "edge_density": 0.133,
+      "frames": 134.0,
+      "width": 600.0,
+      "height": 400.0
+    },
+    "04c_fourier_eclipse_pulse.mp4": {
+      "sharpness": 35.465,
+      "rms_contrast": 32.473,
+      "colorfulness": 73.689,
+      "entropy": 6.807,
+      "edge_density": 0.146,
+      "frames": 180.0,
+      "width": 640.0,
+      "height": 640.0
+    },
+    "06_cat_eating.mp4": {
+      "sharpness": 1182.599,
+      "rms_contrast": 23.868,
+      "colorfulness": 45.35,
+      "entropy": 6.458,
+      "edge_density": 0.157,
+      "frames": 108.0,
+      "width": 480.0,
+      "height": 300.0
+    }
+  },
+  "deltas_pct": {
+    "01_causal_4d_timelapse.mp4": {
+      "sharpness": -8.7,
+      "rms_contrast": 5.2,
+      "colorfulness": 40.7,
+      "entropy": 0.7,
+      "edge_density": -3.5
+    },
+    "02_pareidolia_bezier_film.mp4": {
+      "sharpness": -9.7,
+      "rms_contrast": -4.2,
+      "colorfulness": 0.1,
+      "entropy": -0.2,
+      "edge_density": -43.0
+    },
+    "03_string_art_loom.mp4": {
+      "sharpness": -4.4,
+      "rms_contrast": 29.5,
+      "colorfulness": -5.9,
+      "entropy": -6.6,
+      "edge_density": -19.5
+    },
+    "04a_morphogenesis_growth.mp4": {
+      "sharpness": -21.2,
+      "rms_contrast": 29.9,
+      "colorfulness": 52.6,
+      "entropy": 19.1,
+      "edge_density": 19.4
+    },
+    "04b_falling_sand_symphony.mp4": {
+      "sharpness": 0.0,
+      "rms_contrast": 0.0,
+      "colorfulness": 0.0,
+      "entropy": 0.0,
+      "edge_density": 0.0
+    },
+    "04c_fourier_eclipse_pulse.mp4": {
+      "sharpness": -16.8,
+      "rms_contrast": -16.1,
+      "colorfulness": 1.5,
+      "entropy": -2.8,
+      "edge_density": -47.9
+    },
+    "06_cat_eating.mp4": {
+      "sharpness": 0.0,
+      "rms_contrast": 0.0,
+      "colorfulness": 0.0,
+      "entropy": 0.0,
+      "edge_density": 0.0
+    }
+  }
+}
